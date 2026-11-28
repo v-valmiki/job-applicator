@@ -1565,3 +1565,4 @@
 - [ ] **Genentech** - Software Engineer Intern - Robotics - Lab Automation | South SF | Summer 2027 | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832
 - [ ] **Bank of Montreal** - Software Engineer Co-op Intern | San Ramon, CA | Winter 2027 | https://bmo.wd3.myworkdayjobs.com/Privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974
 - [ ] **Draper** - Simulation Engineer Intern | Cambridge, MA | Summer 2027 | https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181
+- [ ] **L.L.Bean** - Marketing Analytics Intern | Freeport, ME | Summer 2027 | https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305
