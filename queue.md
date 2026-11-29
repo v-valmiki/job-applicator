@@ -1566,3 +1566,9 @@
 - [ ] **Bank of Montreal** - Software Engineer Co-op Intern | San Ramon, CA | Winter 2027 | https://bmo.wd3.myworkdayjobs.com/Privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974
 - [ ] **Draper** - Simulation Engineer Intern | Cambridge, MA | Summer 2027 | https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181
 - [ ] **L.L.Bean** - Marketing Analytics Intern | Freeport, ME | Summer 2027 | https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305
+- [ ] **PayPal** - Software Engineer Intern | Austin, TX, San Jose, CA, Chicago, IL, Omaha, NE, Scottsdale, AZ | Summer 2027 | https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586
+- [ ] **PayPal** - Data Scientist Intern | San Jose, CA | Summer 2027 | https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582
+- [ ] **PayPal** - Machine Learning Engineer Intern | San Jose, CA | Summer 2027 | https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581
+- [ ] **PayPal** - Mobile Engineer Intern | Austin, TX, San Jose, CA, Chicago, IL, Omaha, NE, Scottsdale, AZ | Summer 2027 | https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583
+- [ ] **TTM Technologies** - Software Engineer Intern | Farmingdale, NY | Summer 2027 | https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948
+- [ ] **TTM Technologies** - Software Engineer Intern | Syracuse, NY | Summer 2027 | https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253
