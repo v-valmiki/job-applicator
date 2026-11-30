@@ -1572,3 +1572,6 @@
 - [ ] **PayPal** - Mobile Engineer Intern | Austin, TX, San Jose, CA, Chicago, IL, Omaha, NE, Scottsdale, AZ | Summer 2027 | https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583
 - [ ] **TTM Technologies** - Software Engineer Intern | Farmingdale, NY | Summer 2027 | https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948
 - [ ] **TTM Technologies** - Software Engineer Intern | Syracuse, NY | Summer 2027 | https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253
+- [ ] **Live Nation Entertainment** - Strategy and Analytics Intern | Beverly Hills, CA | Spring 2027 | https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525
+- [ ] **Rochester Regional Health** - Web Applications Co-op | Rochester, NY, Remote in USA | N/A | https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333
+- [ ] **Johns Hopkins Applied Physics Laboratory** - Engineer/Analyst Intern - ISRT and BMC2 Applications | Laurel, MD | Summer 2027 | https://careers.jhuapl.edu/jobs/60678?icims=1&lang=en-us
