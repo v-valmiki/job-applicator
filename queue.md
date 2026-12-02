@@ -1610,3 +1610,56 @@
 - [ ] **MarshBerry** - Data Analyst Intern | Beachwood, OH | Summer 2027 | https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e
 - [ ] **Uber Freight** - Software Engineer Intern - Summer 2027 | Chicago, IL | Summer 2027 | https://job-boards.greenhouse.io/uberfreight/jobs/5476043008
 - [ ] **Zebra Technologies** - Product Management Intern - Gen AI | Holtsville, NY | Summer 2027 | https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655
+- [ ] **iHeartMedia** - Sales Research Insights Intern | NYC | Summer 2027 | https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3
+- [ ] **ByteDance** - Software Engineer Intern - CIS | San Jose, CA | Winter 2027 | https://jobs.bytedance.com/en/position/7713877957139810613/detail
+- [ ] **RaceTrac** - Software Developer Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044
+- [ ] **Robinhood** - Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 | https://boards.greenhouse.io/robinhood/jobs/8417735
+- [ ] **ByteDance** - Software Engineer Graduate Intern | San Jose, CA | Fall 2027 | https://jobs.bytedance.com/en/position/7714218114375764277/detail
+- [ ] **Microsoft** - UX Engineer Intern | Redmond, WA | Summer 2027 | https://apply.careers.microsoft.com/careers/job/1970393557078228
+- [ ] **Bandwidth** - Data Platform Engineer Intern | Raleigh, NC | Summer 2027 | https://job-boards.greenhouse.io/bandwidth/jobs/8432223
+- [ ] **Wayve** - Intern | Sunnyvale, CA | Summer 2027 | https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true
+- [ ] **West Bend Insurance** - IT Intern - IT Software Engineer | Madison, WI, West Bend, WI | Summer 2027 | https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false
+- [ ] **QTS** - Software Engineering & DevOps Intern | Ashburn, VA | Summer 2027 | https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591
+- [ ] **BlackRock** - CUNY Sophomore Intern - Technology - Data Analytics & Modeling | NYC | Summer 2027 | https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344
+- [ ] **Verizon Communications** - Marketing Technology Engineering Intern | Basking Ridge, Bernards, NJ | Summer 2027 | https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284
+- [ ] **Tokio Marine North America Services** - Information Technology Intern | Bala Cynwyd, PA | Summer 2027 | https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209
+- [ ] **Lettuce Entertain You** - Lettuce Corporate Intern - Marketing Analytics | Chicago, IL | Summer 2027 | https://careers-leye.icims.com/jobs/3562/job?mobile=true&needsRedirect=false
+- [ ] **W.W. Grainger** - Applied Machine Learning Intern - Applied Machine Learning | Chicago, IL | Summer 2027 | https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors
+- [ ] **Moloco** - Machine Learning Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 | https://job-boards.greenhouse.io/moloco/jobs/8220103003
+- [ ] **W.W. Grainger** - Data Science Intern | Lake Forest, IL | Summer 2027 | https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors
+- [ ] **Moloco** - Software Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 | https://job-boards.greenhouse.io/moloco/jobs/8220100003
+- [ ] **Intuitive Surgical** - Product Analytics & Data Science Intern | Sunnyvale, CA | Summer 2027 | https://jobs.smartrecruiters.com/Intuitive/744000164650119
+- [ ] **Waste Management** - Data Science Intern | Franklin, TN | Summer 2027 | https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471
+- [ ] **State of Wisconsin Investment Board** - Data Scientist Intern | Madison, WI | Summer 2027 | https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331
+- [ ] **Shamrock Foods Company** - Data Analytics Engineer Intern | Phoenix, AZ | Summer 2027 | https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef
+- [ ] **Shamrock Foods Company** - Produce Analytics Intern | Phoenix, AZ | Summer 2027 | https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea
+- [ ] **Shamrock Foods Company** - Sales Analytics Intern | Phoenix, AZ | Summer 2027 | https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf
+- [ ] **Formlabs** - Business Systems Engineer Intern | Somerville, MA | Summer 2027 | https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896
+- [ ] **Lettuce Entertain You** - Lettuce Corporate Intern - Marketing Analytics | Chicago, IL | Summer 2027 | https://leye.jibeapply.com/jobs/3562?icims=1&lang=en-us
+- [ ] **Trimble** - Product Management Intern | Westminster, CO | Summer 2027 | https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296
+- [ ] **Trimble** - Product Management Intern | Westminster, CO | Summer 2027 | https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295
+- [ ] **Centene** - Community Impact Data & Reporting Intern | Remote in USA | Summer 2027 | https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Intern--Undergraduate---Summer-_1674027
+- [ ] **PricewaterhouseCoopers (PwC)** - State and Local Tax Intern - Salt - Data Engineering | Houston, TX, Washington, DC, Dallas, TX, Rosemont, IL, Chicago, IL, NYC | Summer 2027 | https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD
+- [ ] **RaceTrac** - Retail Technologies Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046
+- [ ] **RaceTrac** - Enterprise Analytics Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040
+- [ ] **RaceTrac** - Data Science Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1
+- [ ] **RaceTrac** - Compliance Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169
+- [ ] **Simons Foundation** - Software Engineer Intern | NYC | Summer 2027 | https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210
+- [ ] **RaceTrac** - Fuels and Energy Data and AI Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038
+- [ ] **Ralliant** - Software Architecture Intern | Beaverton, OR | Summer 2027 | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150
+- [ ] **Ralliant** - Marketing Analyst Intern | Beaverton, OR | Summer 2027 | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306
+- [ ] **State of Nebraska** - Data Intern | Lincoln, NE | Spring 2027 | https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1
+- [ ] **S&P Global** - Summer Intern - Index Design | Dallas, TX | Summer 2027 | https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2
+- [ ] **Leidos** - Aviation Software Engineer Intern | Huntsville, AL | Summer 2027 | https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1
+- [ ] **Podium** - Product Intern | Lehi, UT | Spring 2027, Summer 2027 | https://job-boards.greenhouse.io/podium81/jobs/8395930
+- [ ] **Veradigm** - Product Management Intern | Raleigh, NC | Spring 2027 | https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252
+- [ ] **Adobe** - Product Manager Intern - Adobe.com - AI Acquisition Growth | SF, San Jose, CA | Summer 2027 | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408
+- [ ] **Sanofi** - Manufacturing Science and Technology Intern | Swiftwater, PA | Summer 2027 | https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1
+- [ ] **Sanofi** - Smart Factory Intern | Swiftwater, PA | Summer 2027 | https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242
+- [ ] **SharkNinja** - HR Operations & AI Intern | Needham, MA, NYC, Bay Harbor Islands, FL | Spring 2027 | https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006
+- [ ] **Tensordyne** - System Software / Embedded Intern | Sunnyvale, CA | Summer 2027 | https://job-boards.greenhouse.io/tensordyne/jobs/8967812002
+- [ ] **SharkNinja** - Applied AI and Analytics Intern | Miami, FL, Needham, MA | Summer 2027 | https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006
+- [ ] **Shield AI** - Perception Software Engineering Intern - Hardware Test - Software Engineering | Seattle, WA | Summer 2027 | https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true
+- [ ] **PPL** - AI Governance & Automation Intern | Louisville, KY, Providence, RI, Allentown, PA | Summer 2027 | https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us
+- [ ] **Intuitive Surgical** - Software Engineer Intern | Sunnyvale, CA | Summer 2027 | https://jobs.smartrecruiters.com/Intuitive/744000164668929
+- [ ] **ASML** - Operational Efficiency Engineer Intern | San Diego, CA | Summer 2027 | https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669
