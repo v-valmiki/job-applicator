@@ -1663,3 +1663,36 @@
 - [ ] **PPL** - AI Governance & Automation Intern | Louisville, KY, Providence, RI, Allentown, PA | Summer 2027 | https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us
 - [ ] **Intuitive Surgical** - Software Engineer Intern | Sunnyvale, CA | Summer 2027 | https://jobs.smartrecruiters.com/Intuitive/744000164668929
 - [ ] **ASML** - Operational Efficiency Engineer Intern | San Diego, CA | Summer 2027 | https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669
+- [ ] **Red Bull** - Data Analytics & CRM Intern | Harrison, NJ | Spring 2027 | https://jobs.smartrecruiters.com/RedBull/744000164823832
+- [ ] **RaceTrac** - Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034
+- [ ] **M&T Bank** - Technology Intern | Buffalo, NY | Summer 2027 | https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627
+- [ ] **Moog** - Computer Science Intern - Data Analytics | Buffalo, NY | Spring 2027 | https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766
+- [ ] **State Street** - Liquidity Product Intern - Liquidity Product Team | Boston, MA | Summer 2027 | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794
+- [ ] **Northrop Grumman** - Software Engineer Intern | Chandler, AZ | Summer 2027 | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1
+- [ ] **7-Eleven** - Customer Insights Intern | Irving, TX | Summer 2027 | https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025
+- [ ] **Synopsys** - R&D Intern - Hav | Sunnyvale, CA | Summer 2027 | https://synopsys.avature.net/careers/JobDetail/19943
+- [ ] **Veradigm** - Client Success Analytics Intern | Raleigh, NC | Spring 2027 | https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224
+- [ ] **Texas Capital Bank** - Technology Intern | Richardson, TX | Summer 2027 | https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1
+- [ ] **Arch Capital Group** - Digital Product Management Intern | Greensboro, NC | Summer 2027 | https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134
+- [ ] **Raymond James Financial** - Enterprise Data Office Summer Associate Intern | Pittsburgh, PA | Summer 2027 | https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980
+- [ ] **Tesla** - CAE Engineer Intern - Drive Systems | Palo Alto, CA | Summer 2027 | https://www.tesla.com/careers/search/job/291767
+- [ ] **Raymond James Financial** - Technology Summer Associate Intern | Pittsburgh, PA | Summer 2027 | https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984
+- [ ] **Boston Properties** - IT Data Services Co-op | Boston, MA | N/A | https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26192
+- [ ] **Langan Engineering & Environmental Services** - GIS Intern Co-op - GIS | Philadelphia, PA | Summer 2027 | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009
+- [ ] **Langan Engineering & Environmental Services** - GIS Intern Co-op - GIS | Charlotte, NC | Summer 2027 | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009
+- [ ] **Langan Engineering & Environmental Services** - GIS Intern Co-op - GIS | Denver, CO | Summer 2027 | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009
+- [ ] **Hyundai Motor Company** - UX Prototype Intern | Irvine, CA | Summer 2027 | https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors
+- [ ] **Withum** - Technology Innovation Intern | Hanover, NJ, NYC | Summer 2027 | https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748
+- [ ] **Shamrock Foods Company** - Data Science Intern - Workforce Intelligence | Phoenix, AZ | Summer 2027 | https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df
+- [ ] **Atlassian** - Financial Data Analyst Intern | SF | Summer 2027 | https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job
+- [ ] **Staples** - Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | Summer 2027 | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151
+- [ ] **Staples** - Print & Marketing Services Intern | Framingham, MA | Summer 2027 | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289
+- [ ] **Ameren** - Application Development Co-op | St. Louis, MO | Fall 2027 | https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1
+- [ ] **Arkansas Blue Cross** - Data Integration Developer Intern | Little Rock, AR | Summer 2027 | https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897
+- [ ] **T-Mobile** - Software Engineer Intern | Overland Park, KS | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981
+- [ ] **PrizePicks** - Data Science Intern | Atlanta, GA | Spring 2027 | https://prizepicks.com/position?gh_jid=8209421003
+- [ ] **T-Mobile** - Software Engineering Intern | Atlanta, GA | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974
+- [ ] **Tapestry** - Data Analyst Intern | Jacksonville, FL | Summer 2027 | https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950
+- [ ] **Podium** - Software Engineer Intern | Lehi, UT | Summer 2027 | https://job-boards.greenhouse.io/podium81/jobs/8396524
+- [ ] **Revelyst** - Marketing Analyst Intern | Irvine, CA | Summer 2027 | https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1
+- [ ] **Rivian and Volkswagen Group Technologies** - Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | Summer 2027, Fall 2027 | https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true
