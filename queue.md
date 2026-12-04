@@ -1734,3 +1734,6 @@
 - [ ] **Synopsys** - Research and Development Intern | Marlborough, MA | Summer 2027 | https://synopsys.avature.net/careers/JobDetail/19962
 - [ ] **Oregon State University** - Research Assistant Intern - Apparel Design | Corvallis, OR | Winter 2026 | https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Research-Assistant---Apparel-Design_JR0002138
 - [ ] **Tesla** - Software Engineer Intern - Robotaxi | Austin, TX | Summer 2027 | https://www.tesla.com/careers/search/job/291830
+- [ ] **Proofpoint** - AI GTM Engineer Intern - Marketing Intelligence | Sunnyvale, CA | Summer 2027 | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080
+- [ ] **Veolia** - Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10619681/software-engineering-intern
