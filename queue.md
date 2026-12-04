@@ -1737,3 +1737,7 @@
 - [ ] **Proofpoint** - AI GTM Engineer Intern - Marketing Intelligence | Sunnyvale, CA | Summer 2027 | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080
 - [ ] **Veolia** - Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229
 - [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10619681/software-engineering-intern
+- [ ] **Chick-fil-A** - Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA | Summer 2027 | https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us
+- [ ] **CareBridge** - Engineering Intern | Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA | Summer 2027 | https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2
+- [ ] **CoStar Group** - Data Science Intern | Richmond, VA | Summer 2027 | https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1
+- [ ] **Ralliant** - Software Engineer Intern | Beaverton, OR | Summer 2027 | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383
