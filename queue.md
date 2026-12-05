@@ -1783,3 +1783,4 @@
 - [ ] **Applied Materials** - Product Line Management Intern | Santa Clara, CA | Summer 2027 | https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872
 - [ ] **Preference Model** - Research Fellow - Alignment & Safety | SF | Winter 2027, Summer 2027 | https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true
 - [ ] **Tactile Medical** - Payer Relations Intern | Minneapolis, MN | Summer 2027 | https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009
+- [ ] **Seven Research** - Machine Learning Engineer Intern | NYC | Summer 2027 | https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008
