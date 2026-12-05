@@ -1741,3 +1741,43 @@
 - [ ] **CareBridge** - Engineering Intern | Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA | Summer 2027 | https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2
 - [ ] **CoStar Group** - Data Science Intern | Richmond, VA | Summer 2027 | https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1
 - [ ] **Ralliant** - Software Engineer Intern | Beaverton, OR | Summer 2027 | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383
+- [ ] **Live Nation Entertainment** - Product Management Intern - Festiverse - College Associate | NYC | Summer 2027 | https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753
+- [ ] **First Financial Bank** - Advanced Analytics & Product Delivery Intern | Cincinnati, OH | Summer 2027 | https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461
+- [ ] **McKinstry** - AI Software Development Intern | Seattle, WA | Summer 2027 | https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false
+- [ ] **McKinstry** - AI Intern | Seattle, WA | Summer 2027 | https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false
+- [ ] **Integration Innovation (i3)** - Software Engineering Intern | Huntsville, AL | Summer 2027 | https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us
+- [ ] **US Foods** - Application Developer Intern | Rosemont, IL | Summer 2027 | https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447
+- [ ] **iHeartMedia** - Digital Product Management Intern | NYC | Summer 2027 | https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3
+- [ ] **Jones Lang LaSalle** - Data Analytics Intern | Atlanta, GA | Summer 2027 | https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10621263/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10621264/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10621262/software-engineering-intern
+- [ ] **Bloom Nutrition** - Influencer Marketing Data Analyst Intern | Austin, TX | Winter 2027 | https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10621266/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10621265/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10621267/software-engineering-intern
+- [ ] **Tesla** - Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | https://www.tesla.com/careers/search/job/292179
+- [ ] **Johns Hopkins Applied Physics Laboratory** - Distributed Tactical Awareness & Decision-Making Group Intern | Laurel, MD | Summer 2027 | https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us
+- [ ] **RaceTrac** - Data Governance Intern | Atlanta, GA | Summer 2027 | https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042
+- [ ] **Parsons** - Data Science Intern | Huntsville, AL | Summer 2027 | https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304
+- [ ] **Parsons** - Computer Engineering Intern | Remote in USA | Spring 2027 | https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303
+- [ ] **Draper** - Machine Intelligence Intern | Cambridge, MA, Remote in USA | Summer 2027 | https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982
+- [ ] **NCR Voyix** - Software Engineer Intern | Atlanta, GA | Summer 2027 | https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3
+- [ ] **University Corporation for Atmospheric Research** - Student Intern | Remote in USA, Boulder, CO | Summer 2027 | https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1
+- [ ] **Lazard** - Data Governance Intern | NYC | Summer 2027 | https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894
+- [ ] **Tactile Medical** - Data Analytics Intern - Enablement | Minneapolis, MN | Summer 2027 | https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009
+- [ ] **Tactile Medical** - Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
+- [ ] **Rescale** - Agentic AI Solutions Intern | Remote in USA | Spring 2027 | https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true
+- [ ] **Crane Co.** - Software Engineer Intern | Lynnwood, WA | Summer 2027 | https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036
+- [ ] **T-Mobile** - Software Engineering AI & Data Intelligence Intern | Bellevue, WA | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364
+- [ ] **T-Mobile** - Software Engineer Intern | Atlanta, GA | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169
+- [ ] **Xometry** - Marketing Analytics Intern | Lexington, KY, North Bethesda, MD | Summer 2027 | https://job-boards.greenhouse.io/xometry/jobs/5317432007
+- [ ] **TerraPower** - AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009
+- [ ] **TerraPower** - AI Developer Intern - Finance | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009
+- [ ] **Honeywell** - Full Stack Data Engineer Co-op | Atlanta, GA | N/A | https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301
+- [ ] **TerraPower** - Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009
+- [ ] **Snap** - Research Intern | Bellevue, WA | Summer 2027 | https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689
+- [ ] **Starfish Space** - Software Engineer Intern | Tukwila, WA | Summer 2027 | https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true
+- [ ] **TerraPower** - Operations Technical Data Intern | Everett, WA | Summer 2027 | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009
+- [ ] **Applied Materials** - Product Line Management Intern | Santa Clara, CA | Summer 2027 | https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872
