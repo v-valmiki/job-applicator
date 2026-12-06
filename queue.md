@@ -1784,3 +1784,5 @@
 - [ ] **Preference Model** - Research Fellow - Alignment & Safety | SF | Winter 2027, Summer 2027 | https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true
 - [ ] **Tactile Medical** - Payer Relations Intern | Minneapolis, MN | Summer 2027 | https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009
 - [ ] **Seven Research** - Machine Learning Engineer Intern | NYC | Summer 2027 | https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008
+- [ ] **KLA** - Software Engineer Intern | Milpitas, CA | Winter 2027, Spring 2028, Summer 2028 | https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462
+- [ ] **KLA** - Materials Science & Data Analytics R&D Intern | Milpitas, CA | Winter 2027, Spring 2028, Summer 2028 | https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463
