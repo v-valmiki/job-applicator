@@ -1786,3 +1786,5 @@
 - [ ] **Seven Research** - Machine Learning Engineer Intern | NYC | Summer 2027 | https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008
 - [ ] **KLA** - Software Engineer Intern | Milpitas, CA | Winter 2027, Spring 2028, Summer 2028 | https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462
 - [ ] **KLA** - Materials Science & Data Analytics R&D Intern | Milpitas, CA | Winter 2027, Spring 2028, Summer 2028 | https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463
+- [ ] **Colgate-Palmolive** - Customer Experience Service Center Analyst Intern | Overland Park, KS | Summer 2027 | https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors
+- [ ] **Colgate-Palmolive** - CX Measurement Analyst Intern | Overland Park, KS | Summer 2027 | https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors
