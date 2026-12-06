@@ -1788,3 +1788,8 @@
 - [ ] **KLA** - Materials Science & Data Analytics R&D Intern | Milpitas, CA | Winter 2027, Spring 2028, Summer 2028 | https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463
 - [ ] **Colgate-Palmolive** - Customer Experience Service Center Analyst Intern | Overland Park, KS | Summer 2027 | https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors
 - [ ] **Colgate-Palmolive** - CX Measurement Analyst Intern | Overland Park, KS | Summer 2027 | https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors
+- [ ] **TE Connectivity** - Product Management Intern | Middletown, PA | Summer 2027 | https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors
+- [ ] **Colgate-Palmolive** - Digital Product Management Intern | Overland Park, KS | Summer 2027 | https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors
+- [ ] **Skyworks** - AI/ML Intern | United States | Winter 2027, Summer 2027, Fall 2027 | https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors
+- [ ] **Skyworks** - Agentic Mixed-Signal Verification Platform Co-op | United States | Winter 2027, Spring 2027 | https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400/?ats=successfactors
+- [ ] **Skyworks** - Data Engineering Co-op | United States | Summer 2027, Fall 2027 | https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors
