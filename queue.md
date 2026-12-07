@@ -1793,3 +1793,4 @@
 - [ ] **Skyworks** - AI/ML Intern | United States | Winter 2027, Summer 2027, Fall 2027 | https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors
 - [ ] **Skyworks** - Agentic Mixed-Signal Verification Platform Co-op | United States | Winter 2027, Spring 2027 | https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400/?ats=successfactors
 - [ ] **Skyworks** - Data Engineering Co-op | United States | Summer 2027, Fall 2027 | https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors
+- [ ] **Philips** - Service Operations Intern | Bedford, MA | Summer 2027 | https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710
