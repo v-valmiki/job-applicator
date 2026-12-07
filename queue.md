@@ -1797,3 +1797,17 @@
 - [ ] **Solventum** - Data Science Intern | Eagan, MN | Summer 2027 | https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929
 - [ ] **RTX** - Engine Diagnostics Analytics and Data Engineer Intern | Connecticut, East Hartford, CT | Summer 2027 | https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654
 - [ ] **RTX** - Statistics & Data Analytics Intern | East Hartford, CT | Summer 2027 | https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089
+- [ ] **Microsoft** - Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | Summer 2027 | https://apply.careers.microsoft.com/careers/job/1970393557114913
+- [ ] **CoStar Group** - Product Intern | Richmond, VA | Summer 2027 | https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987
+- [ ] **Data Systems Analysts** - Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA | N/A | https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008
+- [ ] **OCLC** - Security Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989
+- [ ] **Milliman** - AI Product Engineer Intern - CMH Health | Remote in USA | Spring 2027 | https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143
+- [ ] **AbbVie** - RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 | https://jobs.smartrecruiters.com/AbbVie/3743990017292445
+- [ ] **State of North Carolina** - Groundwater Quality Data & Visualization Intern | Raleigh, NC | Summer 2027 | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687
+- [ ] **Smartsheet** - Software Engineering Intern - Subscriptions Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetur/jobs/8457811
+- [ ] **GM Financial** - Robotic Process Automation Intern | Irving, TX | Summer 2027 | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394
