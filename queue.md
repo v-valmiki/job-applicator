@@ -1811,3 +1811,26 @@
 - [ ] **State of North Carolina** - Groundwater Quality Data & Visualization Intern | Raleigh, NC | Summer 2027 | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687
 - [ ] **Smartsheet** - Software Engineering Intern - Subscriptions Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetur/jobs/8457811
 - [ ] **GM Financial** - Robotic Process Automation Intern | Irving, TX | Summer 2027 | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394
+- [ ] **STV** - Data Analyst Intern | SF | Spring 2027 | https://stvinc.wd5.myworkdayjobs.com/stv/job/Montgomery-Street-San-Francisco-California/Data-Analyst-Intern---Spring-2027_JR6607-1
+- [ ] **PNC Financial Services** - Product Innovation Intern | Philadelphia, PA, Pittsburgh, PA | Summer 2027 | https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1
+- [ ] **PNC Financial Services** - Data, Modeling, and Analytics Intern - Modeling | Tysons, VA, Pittsburgh, PA, East Brunswick, NJ | Summer 2027 | https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1
+- [ ] **iCapital Network** - Data Governance Intern - Engineering and Analytics | NYC | Summer 2027 | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002
+- [ ] **Parspec** - Application Engineer Intern | San Mateo, CA | Summer 2027 | https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true
+- [ ] **AeroVironment** - Data Analytics and GenAI Intern | Albuquerque, NM | Summer 2027 | https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515
+- [ ] **University of Phoenix** - Application Engineer Intern | Remote in USA | Summer 2027 | https://uop.avature.net/careers/JobDetail/26100
+- [ ] **AeroVironment** - Data Analytics and Generative AI Intern | Simi Valley, CA | Summer 2027 | https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513
+- [ ] **Cooper Standard** - AI & Digital Tools Intern - Fluids Product Development | Northville, MI | Summer 2027 | https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594
+- [ ] **ASML** - Data Engineer Co-op Intern | San Diego, CA | N/A | https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239
+- [ ] **Veolia** - Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499
+- [ ] **Ally Financial** - Technology Intern - Software Engineering | Detroit, MI, Charlotte, NC | Summer 2027 | https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501
+- [ ] **Pinterest** - Software Engineer Intern | Remote in USA | Summer 2027 | https://www.pinterestcareers.com/jobs/?gh_jid=8443043
+- [ ] **Smartsheet** - Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673
+- [ ] **Smartsheet** - Software Engineering Intern - Table Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526
+- [ ] **G2** - AI Engineering Intern | Chicago, IL | Winter 2027 | https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true
+- [ ] **Northrop Grumman** - AI and Data Analyst Intern | Falls Church, VA | Summer 2027 | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262
+- [ ] **Underwriters Laboratories** - Data Science Intern | Remote in USA | Summer 2027 | https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1
+- [ ] **Proofpoint** - AI Engineer Intern | Sunnyvale, CA | Summer 2027 | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099
+- [ ] **Proofpoint** - Software Engineer Intern | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | Summer 2027 | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093
+- [ ] **Smartsheet** - Software Engineer Intern - Find Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665
+- [ ] **Smartsheet** - Software Engineering Intern - Vsactual | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760
+- [ ] **Nestle** - Ecommerce Intern | NYC | Summer 2027 | https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors
