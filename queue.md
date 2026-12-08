@@ -1834,3 +1834,13 @@
 - [ ] **Smartsheet** - Software Engineer Intern - Find Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665
 - [ ] **Smartsheet** - Software Engineering Intern - Vsactual | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760
 - [ ] **Nestle** - Ecommerce Intern | NYC | Summer 2027 | https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors
+- [ ] **Axcelis Technologies** - Data Scientist Co-op | Beverly, MA | N/A | https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184
+- [ ] **National Life** - Data Science Intern - Summer 2027 | Montpelier, VT, Addison, TX | Summer 2027 | https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009
+- [ ] **Medpace** - Software Development Co-op | Cincinnati, OH | Summer 2027 | https://careers.medpace.com/jobs/14082?icims=1&lang=en-us
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994
+- [ ] **SharkNinja** - Product Development Co-op | Needham, MA | Spring 2027 | https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006
+- [ ] **SharkNinja** - Product Development Co-op | Needham, MA | Spring 2027 | https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006
+- [ ] **Madison International Realty** - Business Analytics Intern | NYC | Spring 2027 | https://madisonint.bamboohr.com/careers/21/
+- [ ] **Marmon Holdings** - ERP Data Reporting Intern | Chicago, IL | Summer 2027 | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1
+- [ ] **Marmon Holdings** - AI Development Intern - Data Services | Chicago, IL | Summer 2027 | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
