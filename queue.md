@@ -1844,3 +1844,44 @@
 - [ ] **Madison International Realty** - Business Analytics Intern | NYC | Spring 2027 | https://madisonint.bamboohr.com/careers/21/
 - [ ] **Marmon Holdings** - ERP Data Reporting Intern | Chicago, IL | Summer 2027 | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1
 - [ ] **Marmon Holdings** - AI Development Intern - Data Services | Chicago, IL | Summer 2027 | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
+- [ ] **RAVE Aerospace** - Product Management Intern | Brea, CA | Winter 2027 | https://apply.workable.com/raveaerospace/j/3DB5554B06/apply
+- [ ] **Lucid Motors** - IT AI Engineering Intern | Newark, CA | Summer 2027 | https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007
+- [ ] **Williams International** - Full Stack Developer Intern | Pontiac, MI | Summer 2027 | https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5
+- [ ] **Kentucky Farm Bureau** - Business Research Assistant Intern | Louisville, KY | Summer 2027 | https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false
+- [ ] **Kentucky Farm Bureau** - Application Programmer Analyst Intern | Louisville, KY | Summer 2027 | https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false
+- [ ] **Virginia Green** - Applications & Analytics Intern | Richmond, VA | Summer 2027 | https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply
+- [ ] **The American Housing Corporation** - Software Engineering Intern | Austin, TX | Summer 2027 | https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true
+- [ ] **Shamrock Foods Company** - Business Analytics Intern - Commercial Sales | Phoenix, AZ | Summer 2027 | https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07
+- [ ] **Viavi Solutions** - Software Engineer Intern | Indianapolis, IN | Summer 2027 | https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464
+- [ ] **ASML** - Proto Operations Engineer Intern | Wilton, CT | Summer 2027 | https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10622149/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10622150/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10622153/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10622151/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10622152/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10622155/software-engineering-intern
+- [ ] **Amazon** - Software Engineer Intern | SF | Winter 2027 | https://amazon.jobs/en/jobs/10622148/software-engineering-intern
+- [ ] **Eversource Energy** - GIS Intern | Springfield, MA | Summer 2027 | https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636
+- [ ] **Boston Scientific** - Software Engineer Intern | Arden Hills, MN | Summer 2027 | https://bostonscientific.eightfold.ai/careers/job/563602813542891
+- [ ] **Samsung Research America** - Computational Designer Intern - 3D Specialist | SF | Summer 2027 | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002
+- [ ] **Samsung Research America** - Computational Designer Intern | SF | Summer 2027 | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002
+- [ ] **Baxter International** - Data Science Intern | Round Lake, IL | Summer 2027 | https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1
+- [ ] **The Aerospace Corporation** - Data Engineer Intern | Chantilly, VA | Summer 2027 | https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396
+- [ ] **Mercury** - Software Engineer Intern | SF, NYC | Summer 2027 | https://job-boards.greenhouse.io/mercury/jobs/6284031004
+- [ ] **Synopsys** - DME Intern | Exton, PA | Summer 2027 | https://synopsys.avature.net/careers/JobDetail/19985
+- [ ] **Tesla** - Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | Palo Alto, CA, Fremont, CA, California | Summer 2027 | https://www.tesla.com/careers/search/job/291577
+- [ ] **T-Mobile** - Software Engineer Intern | Frisco, TX | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602
+- [ ] **Viking Forest Products** - Business Analytics Intern - Trading Operations | Eden Prairie, MN | Summer 2027 | https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern
+- [ ] **Smartsheet** - Software Engineering Intern - Knowledge Graph Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329
+- [ ] **T-Mobile** - Product Owner Intern | Bellevue, WA, Overland Park, KS | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605
+- [ ] **Gordon Food Service** - MMSC Category Technology Intern | Wyoming, MI | Summer 2027 | https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/MMSC-Category-Technology-Internship_R-57187-2
+- [ ] **Tesla** - Automated Diagnostics Intern | Palo Alto, CA | Summer 2027 | https://www.tesla.com/careers/search/job/292511
+- [ ] **T-Mobile** - Software Engineering Intern | Frisco, TX, Overland Park, KS | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319
+- [ ] **T-Mobile** - Software Engineering Intern | Atlanta, GA | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978
+- [ ] **Tesla** - Product Support Engineer Intern - Service Engineering | Palo Alto, CA | Summer 2027 | https://www.tesla.com/careers/search/job/292388
+- [ ] **Uhaul** - Software Development Intern | Phoenix, AZ | Spring 2027 | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023
+- [ ] **Amgen** - R&D Business Insights & Performance Intern | Remote in USA | Summer 2027 | https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375
+- [ ] **Waymo** - Intern | Mountain View, CA | Summer 2027 | https://careers.withwaymo.com/jobs?gh_jid=8464008
+- [ ] **Absci** - AI Research Intern - Antibody Design | NYC | Summer 2027 | https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true
+- [ ] **GEICO** - TDP Software and AI Intern | Palo Alto, CA, NYC, Bethesda, MD | Summer 2027 | https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024
+- [ ] **FieldPulse** - AI Product Manager Intern | Dallas, TX | Summer 2027 | https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3
