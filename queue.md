@@ -1900,3 +1900,34 @@
 - [ ] **Persona AI** - Reinforcement Learning Engineer Intern | Houston, TX, Pensacola, FL | Spring 2027, Summer 2027, Fall 2027 | https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true
 - [ ] **Persona AI** - Perception Engineer Intern | Houston, TX, Pensacola, FL | Spring 2027, Summer 2027, Fall 2027 | https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true
 - [ ] **Sanofi** - Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1
+- [ ] **Genentech** - 2027 Fall Intern - Multiple Teams | South SF | Summer 2027 | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225
+- [ ] **Westinghouse Electric Company** - Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer 2027 | https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors
+- [ ] **Baxter International** - Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1
+- [ ] **Goaly** - Applied AI Engineer Intern | Palo Alto, CA | Summer 2027 | https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true
+- [ ] **iCapital Network** - AI Intern | NYC | Summer 2027 | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002
+- [ ] **Roche** - RDS Sequencing Network Intern - Sequencing Software Chapter | Santa Clara, CA | Summer 2027 | https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253
+- [ ] **Post Holdings** - Applied Analytics Intern | St. Louis, MO | Summer 2027 | https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us
+- [ ] **Stifel** - Data Analyst Intern | St. Louis, MO | Summer 2027 | https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false
+- [ ] **OCLC** - Software Engineer Intern | Dublin, OH | Summer 2027 | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983
+- [ ] **Marvell** - Legal AI Enablement Intern | Santa Clara, CA | Summer 2027 | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582
+- [ ] **Callaway Golf** - Business Data Reporting and Analytics Intern | Carlsbad, CA | Summer 2027 | https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991
+- [ ] **Baird** - Finance Data & Analytics Intern | Milwaukee, WI | Summer 2027 | https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2
+- [ ] **Motorola Solutions** - Edge AI Engineer Intern | Plantation, FL | Summer 2027 | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568
+- [ ] **Leidos** - Software Engineer Intern | Lawton, OK | Summer 2027 | https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836
+- [ ] **Motorola Solutions** - Audio Software Engineering Intern | Plantation, FL | Summer 2027 | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567
+- [ ] **Marvell** - Legal AI Enablement Intern | Santa Clara, CA | Summer 2027 | https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1
+- [ ] **Stifel** - Data Analyst Intern - Summer 2027 | St. Louis, MO | Summer 2027 | https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us
+- [ ] **Caterpillar** - Corporate Intern - Autonomy & Intelligent Systems Engineering | SF, Irving, TX, Tucson, AZ, Illinois | Summer 2027 | https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1
+- [ ] **Bose** - Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446
+- [ ] **Emerson Collective** - Data Intern | Chicago, IL | Summer 2027 | https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply
+- [ ] **Redapt** - Artificial Intelligence Intern - AI | Las Vegas, NV | Summer 2027 | https://job-boards.greenhouse.io/redapt/jobs/5507059008
+- [ ] **Forward Networks** - AI Engineering Intern | Santa Clara, CA | Summer 2027 | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003
+- [ ] **Forward Networks** - Software Engineer Intern - Java - Apps Team | Santa Clara, CA | Summer 2027 | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003
+- [ ] **Forward Networks** - Productivity Engineering Intern | Santa Clara, CA | Summer 2027 | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003
+- [ ] **Waymo** - Software Engineer Intern - Multiple Teams | Mountain View, CA | Summer 2027 | https://careers.withwaymo.com/jobs?gh_jid=8465430
+- [ ] **Smartsheet** - Software Engineer Intern - Agent Engineering | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895
+- [ ] **Smartsheet** - Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetur/jobs/8471315
+- [ ] **AstraZeneca** - Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | Summer 2027 | https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232
+- [ ] **Mass General Brigham** - Digital Research AI Co-op | Somerville, MA | N/A | https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Digital-Research-AI-Co-op_RQ4083676
+- [ ] **UntilLabs** - Robotics & Software Intern | United States | Winter 2027, Spring 2027 | https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply
+- [ ] **OpenSesame** - AI Intern | Remote in USA | Summer 2027 | https://boards.greenhouse.io/opensesame/jobs/8435502
