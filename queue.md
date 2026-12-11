@@ -1971,3 +1971,17 @@
 - [ ] **Planet Labs** - Software Engineer Intern - Enterprise AI | SF | Summer 2027 | https://job-boards.greenhouse.io/planetlabs/jobs/8448489
 - [ ] **Booz Allen** - Systems Engineer Intern | Fort Walton Beach, FL | Summer 2027 | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053
 - [ ] **BioMarin** - Data Management Science Intern | Remote in USA | Summer 2027 | https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false
+- [ ] **Adobe** - Design Engineer Intern | SF, San Jose, CA | Summer 2027 | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616
+- [ ] **TikTok** - Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 | https://lifeattiktok.com/search/7716921021072296245
+- [ ] **BNSF Railway** - Tech Intern | Remote in USA, Fort Worth, TX | Summer 2027 | https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors
+- [ ] **Allianz** - Performance Analyst Intern | Richmond, VA | Summer 2027 | https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors
+- [ ] **Allianz** - Digital Platforms Intern | Richmond, VA | Summer 2027 | https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors
+- [ ] **Allianz** - AIM Investment Systems Analyst Intern | Minneapolis, MN | Summer 2027 | https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors
+- [ ] **Allianz** - Data Science Intern | Richmond, VA | Summer 2027 | https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors
+- [ ] **Allianz** - Business Analyst Intern | Richmond, VA | Summer 2027 | https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors
+- [ ] **Universal Health Services** - Software Engineer Intern | King of Prussia, PA | Summer 2027 | https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us
+- [ ] **Mott MacDonald** - GIS Intern | Charleston, WV | Summer 2027 | https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors
+- [ ] **Bose** - Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455
+- [ ] **Northrop Grumman** - Software Engineer Intern | Chantilly, VA | Summer 2027 | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870
+- [ ] **Genius Sports** - Engineering Intern | NYC | Summer 2027 | https://boards.greenhouse.io/geniussports/jobs/7988854003
+- [ ] **Elevance Health** - Commercial Product Development Intern | Atlanta, GA | Summer 2027 | https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994
