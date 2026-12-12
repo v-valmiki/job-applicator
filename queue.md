@@ -1985,3 +1985,25 @@
 - [ ] **Northrop Grumman** - Software Engineer Intern | Chantilly, VA | Summer 2027 | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870
 - [ ] **Genius Sports** - Engineering Intern | NYC | Summer 2027 | https://boards.greenhouse.io/geniussports/jobs/7988854003
 - [ ] **Elevance Health** - Commercial Product Development Intern | Atlanta, GA | Summer 2027 | https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994
+- [ ] **Smartsheet** - Software Engineer Intern - AI Experience Team | Bellevue, WA | Summer 2027 | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285
+- [ ] **Veradigm** - Software Development Intern | Raleigh, NC | Spring 2027 | https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267
+- [ ] **TikTok** - AI Product Manager Intern | San Jose, CA | Summer 2027 | https://lifeattiktok.com/search/7717548092419442949
+- [ ] **Lawrence Berkeley National Laboratory** - Environmental Data Management Student Assistant Intern | Berkeley, CA | Winter 2027 | https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993
+- [ ] **Genentech** - Technical Development Intern - Pharma - Engineering and Computer Science Focus | South SF | Summer 2027 | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522
+- [ ] **T-Mobile** - Fintech Platforms Software Engineer Intern | Frisco, TX | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594
+- [ ] **Northrop Grumman** - Software Engineer Intern | Melbourne, FL | Summer 2027 | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952
+- [ ] **T-Mobile** - Software Engineer Intern | Overland Park, KS | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171
+- [ ] **APEX Analytix** - Application Developer Intern | Greensboro, NC | Summer 2027 | https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a
+- [ ] **T-Mobile** - Software Engineer Intern | Atlanta, GA | Summer 2027 | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437
+- [ ] **Philadelphia Gas Works** - Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 | https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false
+- [ ] **Motorola Solutions** - Software Engineer Cybersecurity Services Intern | Salt Lake City, UT, Remote in USA, Chicago, IL, Ashburn, VA, Schaumburg, IL, Plantation, FL | Summer 2027 | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1
+- [ ] **Barr** - GIS Intern - GIS | Minneapolis, MN | Summer 2027 | https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467
+- [ ] **General Dynamics Information Technology** - Artificial Intelligence / Software Developer Intern | Sterling, VA | Summer 2027 | https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1
+- [ ] **Zebra Technologies** - Software Engineer Intern | Lincolnshire, IL | Summer 2027 | https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651
+- [ ] **Port Authority NY NJ** - Summer Intern - Data Analysis & Performance Reporting | Jersey City, NJ | Summer 2027 | https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false
+- [ ] **Eulerity** - Web Development Engineer Intern | NYC | Winter 2027 | https://job-boards.greenhouse.io/eulerity/jobs/4735861006
+- [ ] **The Clearing House** - Data & AI Intern | Winston-Salem, NC, NYC | Summer 2027 | https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251
+- [ ] **The Clearing House** - Real-Time Payments Intern | Winston-Salem, NC, NYC | Summer 2027 | https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259
+- [ ] **The Clearing House** - Chips Tech Intern | Winston-Salem, NC, NYC | Summer 2027 | https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252
+- [ ] **Pinterest** - Product Manager Intern | SF | Summer 2027 | https://www.pinterestcareers.com/jobs/?gh_jid=8443069
+- [ ] **Tesla** - Product Engineer Intern - Applications Engineering | Fremont, CA | Summer 2027 | https://www.tesla.com/careers/search/job/292724
